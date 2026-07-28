@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, add_ticket_note, update_ticket]
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Always-On Coverage, Risk & Compliance]
 ---
 
 # Synology NAS Alerts

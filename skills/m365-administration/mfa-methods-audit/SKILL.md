@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note, update_ticket, c
 connectors: [IT Glue, Hudu]
 scope: global
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance]
 ---
 
 # MFA Methods Audit

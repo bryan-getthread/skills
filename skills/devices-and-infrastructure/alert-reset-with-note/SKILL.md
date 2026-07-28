@@ -6,6 +6,8 @@ tools: [list_ninjaone_alerts, get_ninjaone_device, reset_ninjaone_alert, add_tic
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Alert Reset With Note

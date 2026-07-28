@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, update_ticket, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager, Dispatcher]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Closure Recategorization

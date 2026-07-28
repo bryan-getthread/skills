@@ -6,6 +6,8 @@ tools: [get_ninjaone_device, search_ninjaone_devices, list_ninjaone_alerts, get_
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Disk Space Remediation

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_itglue, add_tick
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Fewer Escalations & Less Noise]
 ---
 
 # ESET PROTECT

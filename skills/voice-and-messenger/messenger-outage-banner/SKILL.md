@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, schedule_ticket]
 connectors: []
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Messenger Outage Banner

@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, add_t
 connectors: [IT Glue, Hudu]
 scope: both
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Supporting Architecture and Engineering Firms

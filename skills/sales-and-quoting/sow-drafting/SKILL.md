@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_knowledge_base, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Sales & Business Development]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # SOW Drafting

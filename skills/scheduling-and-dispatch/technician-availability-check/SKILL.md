@@ -6,6 +6,8 @@ tools: [search_members, search_tickets]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Technician Availability Check

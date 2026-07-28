@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft]
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Retention & Growth (CSAT/Expansion)]
 ---
 
 # Resolution Closing Email

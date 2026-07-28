@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, search_clients]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Reopen Forensics

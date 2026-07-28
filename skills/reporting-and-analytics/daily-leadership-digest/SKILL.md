@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_members, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [MSP Owner / Leadership]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Daily Leadership Digest

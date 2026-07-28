@@ -6,6 +6,8 @@ tools: [create_ticket, search_clients, search_contacts]
 connectors: [Notion]
 scope: global
 flow: no
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Notion Intake Forms

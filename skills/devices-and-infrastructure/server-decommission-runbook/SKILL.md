@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, get_ninjaone_device_activi
 connectors: [NinjaOne, Liongard, IT Glue]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Server Decommission Runbook

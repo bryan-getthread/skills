@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response]
 ---
 
 # Morning Huddle Builder

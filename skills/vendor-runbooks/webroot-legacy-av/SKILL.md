@@ -6,6 +6,8 @@ tools: [search_tickets, search_ninjaone_devices, get_ninjaone_device, get_ninjao
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Webroot Legacy AV

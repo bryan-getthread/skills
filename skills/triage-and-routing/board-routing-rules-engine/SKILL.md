@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, update_ticket, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Board Routing Rules Engine

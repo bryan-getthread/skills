@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, liongard_device, liongard_
 connectors: [NinjaOne, Liongard, IT Glue]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Risk & Compliance]
 ---
 
 # Warranty and EOL Report

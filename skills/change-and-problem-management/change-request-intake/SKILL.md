@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, create_ticket, update_ticket, add
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Change Request Intake

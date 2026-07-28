@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_members, schedul
 connectors: []
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Field Visit Scheduler

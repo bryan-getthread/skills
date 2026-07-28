@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, get_ninjaone_device_link, 
 connectors: [NinjaOne, IT Glue]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # New Workstation Imaging Checklist

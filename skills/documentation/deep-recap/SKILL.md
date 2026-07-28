@@ -6,6 +6,8 @@ tools: [search_tickets, list_recap_templates, add_ticket_note, search_clients]
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Deep Recap

@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_itglue, search_hudu, add_ticket_
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Laptop Return Logistics

@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # PSA Taxonomy Cleanup

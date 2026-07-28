@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses, search_members, searc
 connectors: []
 scope: global
 flow: no
+role: [MSP Owner / Leadership, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # PSA Billing Cycle Prep

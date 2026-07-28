@@ -6,6 +6,8 @@ tools: [search_tickets, search_members]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Dagelijkse samenvatting

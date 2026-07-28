@@ -6,6 +6,8 @@ tools: [list_flows, get_flow, create_flow, update_flow, list_flow_actions, list_
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Flow Builder

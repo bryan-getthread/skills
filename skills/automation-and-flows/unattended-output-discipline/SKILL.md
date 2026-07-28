@@ -6,6 +6,8 @@ tools: []
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Unattended Output Discipline

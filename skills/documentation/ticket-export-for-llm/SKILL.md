@@ -6,6 +6,8 @@ tools: [search_tickets]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Ticket Export for LLM

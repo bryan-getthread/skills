@@ -6,6 +6,8 @@ tools: [search_itglue, search_hudu, search_tickets, add_ticket_note, create_tick
 connectors: [IT Glue, Hudu]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Circuit Inventory

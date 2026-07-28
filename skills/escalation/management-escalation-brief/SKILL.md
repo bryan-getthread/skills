@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, run_assistive_ai, search_contacts, sear
 connectors: []
 scope: single
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Faster Resolution & Response]
 ---
 
 # Management Escalation Brief

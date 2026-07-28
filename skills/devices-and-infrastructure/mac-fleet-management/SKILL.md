@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, get_ninjaone_device_activi
 connectors: [NinjaOne, ConnectWise RMM, IT Glue, Hudu]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Mac Fleet Management

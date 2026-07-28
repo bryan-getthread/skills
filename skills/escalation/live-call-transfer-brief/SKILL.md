@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note, run_assistive_ai]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Live Call Transfer Brief

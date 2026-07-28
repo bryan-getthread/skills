@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, set_ninjaone_device_mainte
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Maintenance Mode Workflow

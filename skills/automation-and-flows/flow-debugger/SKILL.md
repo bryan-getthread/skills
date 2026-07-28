@@ -6,6 +6,8 @@ tools: [list_flows, get_flow, list_intents, get_intent, search_tickets, list_flo
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Flow Debugger

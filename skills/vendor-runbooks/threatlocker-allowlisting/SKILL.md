@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_itglue, add_tick
 connectors: []
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # ThreatLocker Allowlisting

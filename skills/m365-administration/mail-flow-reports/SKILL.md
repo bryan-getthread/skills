@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_knowledge_base, add_ticket_note, 
 connectors: [IT Glue]
 scope: global
 flow: no
+role: [Technician]
+outcome: [Fewer Escalations & Less Noise, Faster Resolution & Response]
 ---
 
 # Mail Flow Reports

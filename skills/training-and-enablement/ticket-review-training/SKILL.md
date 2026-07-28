@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base]
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Ticket Review Training

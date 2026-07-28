@@ -6,6 +6,8 @@ tools: [search_contacts, add_ticket_note, update_ticket]
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Faster Resolution & Response, Risk & Compliance]
 ---
 
 # Compromised Account Containment

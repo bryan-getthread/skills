@@ -6,6 +6,8 @@ tools: [add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Faster Resolution & Response]
 ---
 
 # Screenshot OCR Translate

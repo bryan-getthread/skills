@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts]
 connectors: []
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Meeting Prep Brief

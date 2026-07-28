@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: [Zapier: Microsoft Teams]
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Automation Failure Watch

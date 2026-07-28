@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, list_ninjaone_windows_serv
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Service Restart Runbook

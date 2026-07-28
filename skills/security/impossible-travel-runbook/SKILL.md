@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_itglue, add_ticket_note, update_
 connectors: [IT Glue]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Faster Resolution & Response, Risk & Compliance]
 ---
 
 # Impossible Travel Runbook

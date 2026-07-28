@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, assign_contact, update_
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Voice Catchall Identification

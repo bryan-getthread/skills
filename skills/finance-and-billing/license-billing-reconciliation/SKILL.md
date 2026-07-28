@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, add_ticket_note, search_ninjaone_devices
 connectors: [NinjaOne, ConnectWise RMM]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance, Time & Cost Savings (Capacity)]
 ---
 
 # License Billing Reconciliation

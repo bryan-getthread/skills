@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_ticket_priorities, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Always-On Coverage]
 ---
 
 # After-Hours Coverage Handoff

@@ -6,6 +6,8 @@ tools: [list_boards, list_ticket_statuses, search_tickets, update_ticket, add_ti
 connectors: []
 scope: both
 flow: no
+role: [Dispatcher, Security & Compliance Owner]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # SOC Classification Tree

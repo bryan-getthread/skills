@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_itglue, get_ninj
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # WatchGuard Firewall Alerts

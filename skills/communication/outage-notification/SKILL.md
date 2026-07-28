@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft]
 connectors: []
 scope: single
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Outage Notification

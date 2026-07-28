@@ -6,6 +6,8 @@ tools: [list_recap_templates, run_assistive_ai, log_time_entry, search_tickets]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Custom Time Entry Writer

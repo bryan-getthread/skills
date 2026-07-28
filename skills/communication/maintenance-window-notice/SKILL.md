@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Retention & Growth (CSAT/Expansion)]
 ---
 
 # Maintenance Window Notice

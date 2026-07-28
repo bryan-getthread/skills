@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Silent Ticket Detector

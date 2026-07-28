@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, assign_contact, add_tic
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Default Contact Autofill

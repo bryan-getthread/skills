@@ -6,6 +6,8 @@ tools: [search_tickets, create_ticket, add_ticket_note, update_ticket, list_boar
 connectors: []
 scope: both
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Problem Ticket Creation

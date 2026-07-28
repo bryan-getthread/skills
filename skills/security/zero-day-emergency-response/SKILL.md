@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, add_ticket_note, update_ticket, create_t
 connectors: [NinjaOne, ConnectWise RMM, IT Glue]
 scope: global
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Zero-Day Emergency Response

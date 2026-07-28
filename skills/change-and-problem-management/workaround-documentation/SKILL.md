@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note, update_ticket]
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Workaround Documentation

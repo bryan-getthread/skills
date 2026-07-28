@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_members, schedule_ticket, update
 connectors: [Zapier: Microsoft Outlook, TimeZest]
 scope: single
 flow: no
+role: [Technician, Dispatcher]
+outcome: [Time & Cost Savings (Capacity), Faster Resolution & Response]
 ---
 
 # Zapier Outlook Calendar Booking

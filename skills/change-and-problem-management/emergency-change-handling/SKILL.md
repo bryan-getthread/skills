@@ -6,6 +6,8 @@ tools: [search_tickets, create_ticket, update_ticket, add_ticket_note, send_appr
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Emergency Change Handling

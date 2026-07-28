@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_boards, list_ticket_priorities]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response]
 ---
 
 # Dispatch Control Tower

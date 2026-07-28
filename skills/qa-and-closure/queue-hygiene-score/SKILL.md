@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses, search_contacts, upda
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Queue Hygiene Score

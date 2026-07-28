@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses, update_ticket, add_ti
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Kaseya BMS Workflow

@@ -6,6 +6,8 @@ tools: [search_tickets, create_ticket, update_ticket, add_ticket_note, list_boar
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Post-Incident Action Tracking

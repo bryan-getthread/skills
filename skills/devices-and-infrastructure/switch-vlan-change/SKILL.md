@@ -6,6 +6,8 @@ tools: [search_itglue, search_hudu, liongard_launchpoint, liongard_device, liong
 connectors: [IT Glue, Hudu, Liongard]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Switch VLAN and Port Change

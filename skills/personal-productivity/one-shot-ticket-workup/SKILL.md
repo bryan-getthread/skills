@@ -6,6 +6,8 @@ tools: [run_assistive_ai, search_tickets, list_recap_templates]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # One-Shot Ticket Workup

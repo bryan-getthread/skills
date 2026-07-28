@@ -6,6 +6,8 @@ tools: [search_tickets, search_members]
 connectors: [Zapier: Outlook, Zapier: Microsoft Teams, Zapier: Slack]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Weekly QA Digest

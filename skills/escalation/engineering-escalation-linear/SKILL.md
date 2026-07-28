@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, list_issues, get_issue, create_issue, c
 connectors: [Linear]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Engineering Escalation to Linear

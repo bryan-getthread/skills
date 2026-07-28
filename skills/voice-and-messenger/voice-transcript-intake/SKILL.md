@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, create_ticket, update_t
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Voice Transcript Intake

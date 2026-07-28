@@ -6,6 +6,8 @@ tools: [list_ticket_runbooks, recommend_runbooks, search_runbooks, get_runbook_f
 connectors: [Runbooks]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Runbook Recommender

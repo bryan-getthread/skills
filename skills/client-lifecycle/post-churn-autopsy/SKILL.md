@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients]
 connectors: []
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Post-Churn Autopsy

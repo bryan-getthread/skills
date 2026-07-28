@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, search_knowledge_base, search_itglue, s
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Vendor Escalation Package

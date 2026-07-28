@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: [Zapier: Microsoft Teams]
 scope: single
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Zapier Teams Ticket Notifications

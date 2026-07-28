@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_statuses, list_boards, update_ticket, add_ti
 connectors: []
 scope: both
 flow: yes
+role: [Technician, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Syncro Workflow

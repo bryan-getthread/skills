@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_flows, list_intents]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager, MSP Owner / Leadership]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Automation Opportunity Finder

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_itglue, add_tick
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Fewer Escalations & Less Noise, Faster Resolution & Response]
 ---
 
 # Auvik Network Monitoring

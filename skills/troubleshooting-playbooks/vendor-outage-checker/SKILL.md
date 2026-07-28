@@ -6,6 +6,8 @@ tools: [web_search, add_ticket_note, search_tickets, run_assistive_ai]
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Vendor Outage Checker

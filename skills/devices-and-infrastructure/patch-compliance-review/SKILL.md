@@ -6,6 +6,8 @@ tools: [connectwise_rmm_search_devices, connectwise_rmm_get_device, liongard_met
 connectors: [ConnectWise RMM, Liongard, NinjaOne]
 scope: both
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Patch Compliance Review

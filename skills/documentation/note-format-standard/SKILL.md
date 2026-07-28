@@ -6,6 +6,8 @@ tools: [add_ticket_note]
 connectors: []
 scope: both
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Note Format Standard

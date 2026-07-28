@@ -6,6 +6,8 @@ tools: []
 connectors: [Zapier]
 scope: global
 flow: no
+role: [Service & Ops Manager, MSP Owner / Leadership]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Zapier Action Discovery

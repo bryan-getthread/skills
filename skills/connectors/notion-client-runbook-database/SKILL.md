@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients]
 connectors: [Notion]
 scope: both
 flow: no
+role: [Service & Ops Manager, Technician]
+outcome: [Time & Cost Savings (Capacity), Always-On Coverage]
 ---
 
 # Notion Client Runbook Database

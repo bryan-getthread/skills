@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, assign_contact, update_
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Catchall Routing

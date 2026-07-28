@@ -6,6 +6,8 @@ tools: [search_itglue, search_knowledge_base, search_ninjaone_devices, create_ti
 connectors: [IT Glue, NinjaOne, TimeZest]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # WiFi Heatmap / Site Survey Request

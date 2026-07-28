@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_statuses, update_ticket, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Autotask SLA Workflow

@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, list_ninjaone_organizations, get_ninjaone_devic
 connectors: [NinjaOne, ConnectWise RMM, Liongard, IT Glue, Hudu]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Intune vs RMM Reconciliation

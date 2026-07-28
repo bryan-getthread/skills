@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, log_time_entry, search_members]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Shift Handoff

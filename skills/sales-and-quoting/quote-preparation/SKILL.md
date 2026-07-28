@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, web_search, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Sales & Business Development]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Quote Preparation

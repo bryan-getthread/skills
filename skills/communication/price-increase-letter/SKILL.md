@@ -6,6 +6,8 @@ tools: [search_clients, search_tickets, view_openDraft]
 connectors: []
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Price Increase Letter

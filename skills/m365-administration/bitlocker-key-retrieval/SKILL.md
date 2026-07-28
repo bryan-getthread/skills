@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_knowledge_base, add_ticket_note,
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # BitLocker Key Retrieval

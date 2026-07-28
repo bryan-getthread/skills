@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, create_timezest_scheduli
 connectors: [TimeZest]
 scope: global
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Scheduling Intent Detector

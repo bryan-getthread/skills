@@ -6,6 +6,8 @@ tools: [list_ninjaone_alerts, search_ninjaone_devices, get_ninjaone_device, get_
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician, Dispatcher]
+outcome: [Fewer Escalations & Less Noise, Faster Resolution & Response]
 ---
 
 # NinjaOne Alert Types

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_ninjaone_devices, connectwise_rmm
 connectors: [NinjaOne, ConnectWise RMM]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance, Time & Cost Savings (Capacity)]
 ---
 
 # Seat Count True-Up

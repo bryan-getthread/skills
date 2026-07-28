@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_boards, list_ticket_statuses]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Weekly Ops Report

@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note, update_ticket]
 connectors: []
 scope: single
 flow: yes
+role: [Technician, Security & Compliance Owner]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # Quarantine Release Request

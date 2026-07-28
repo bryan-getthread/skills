@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # End-of-Day Wrap-Up

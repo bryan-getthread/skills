@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, run_assistive_ai]
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Closure Note Completeness

@@ -6,6 +6,8 @@ tools: [get_intent, set_variation_arguments, set_variation_replies, update_varia
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Intent Bulk Variation Update

@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, send_approval, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Risk & Compliance]
 ---
 
 # Site-Aware Approval Routing

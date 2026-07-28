@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Technician, CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion), Fewer Escalations & Less Noise]
 ---
 
 # Bad Review Response Prep

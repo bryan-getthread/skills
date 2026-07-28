@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, send_approval]
 connectors: [Zapier: Slack]
 scope: single
 flow: no
+role: [Service & Ops Manager, Security & Compliance Owner]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Zapier Slack Approval Request

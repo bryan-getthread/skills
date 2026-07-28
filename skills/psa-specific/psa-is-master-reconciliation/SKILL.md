@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_statuses, list_boards, update_ticket, add_ti
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # PSA-Is-Master Reconciliation

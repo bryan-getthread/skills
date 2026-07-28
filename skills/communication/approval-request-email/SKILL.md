@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, send_approval, view_openDraft]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Approval Request Email

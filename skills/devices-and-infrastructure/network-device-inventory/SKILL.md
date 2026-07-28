@@ -6,6 +6,8 @@ tools: [search_itglue, search_hudu, liongard_environment, liongard_device, liong
 connectors: [IT Glue, Hudu, Liongard, NinjaOne]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Network Device Inventory

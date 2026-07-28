@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, list_boards, search_clie
 connectors: []
 scope: single
 flow: yes
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Contract Renewal Routing

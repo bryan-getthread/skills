@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses, list_ticket_prioritie
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # PSA Field Mapping Doc

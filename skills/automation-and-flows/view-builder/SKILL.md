@@ -6,6 +6,8 @@ tools: [view_list, view_save, view_duplicate, view_getCurrent, view_listFilterAt
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager, Dispatcher]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # View Builder

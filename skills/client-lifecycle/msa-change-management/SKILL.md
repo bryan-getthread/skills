@@ -6,6 +6,8 @@ tools: [search_clients, search_contacts, search_tickets, create_ticket, add_tick
 connectors: []
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # MSA Change Management

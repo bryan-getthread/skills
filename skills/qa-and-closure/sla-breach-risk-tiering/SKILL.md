@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_priorities, add_ticket_note, up
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # SLA Breach Risk Tiering

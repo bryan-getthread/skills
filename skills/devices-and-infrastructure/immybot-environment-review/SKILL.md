@@ -6,6 +6,8 @@ tools: [list_immybot_tenants, search_immybot_computers, get_immybot_computer, li
 connectors: [ImmyBot]
 scope: both
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # ImmyBot Environment Review

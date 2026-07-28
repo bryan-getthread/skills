@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, send_
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response, Risk & Compliance]
 ---
 
 # Veeam Restore Operations

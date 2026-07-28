@@ -6,6 +6,8 @@ tools: [search_itglue, search_hudu, search_tickets, update_ticket, add_ticket_no
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # ISP Outage Tracking

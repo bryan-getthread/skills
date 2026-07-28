@@ -6,6 +6,8 @@ tools: [liongard_launchpoint, liongard_query, liongard_metric, search_ninjaone_d
 connectors: [Liongard, NinjaOne, IT Glue, Hudu]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Mobile Fleet Review

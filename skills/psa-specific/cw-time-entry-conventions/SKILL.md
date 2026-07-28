@@ -6,6 +6,8 @@ tools: [search_tickets, log_time_entry, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # CW Time Entry Conventions

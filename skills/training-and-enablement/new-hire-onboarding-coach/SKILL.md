@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, search_knowledge_base, notion-search, no
 connectors: [Notion]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # New Hire Onboarding Coach

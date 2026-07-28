@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_hudu, liongard_cyber_risk_dashboar
 connectors: [IT Glue, Hudu, Liongard]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # NIST CSF Gap Brief

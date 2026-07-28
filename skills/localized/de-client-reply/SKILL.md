@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Kundenantwort

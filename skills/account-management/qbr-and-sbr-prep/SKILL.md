@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, liongard_cyber_risk_das
 connectors: [Liongard, NinjaOne]
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # QBR & SBR Prep

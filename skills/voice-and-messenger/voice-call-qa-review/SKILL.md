@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Voice Call QA Review

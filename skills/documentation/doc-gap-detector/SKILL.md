@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, add_t
 connectors: [IT Glue, Hudu]
 scope: global
 flow: yes
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Doc Gap Detector

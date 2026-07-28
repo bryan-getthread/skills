@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, search_contacts, search_ti
 connectors: [NinjaOne, IT Glue]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Device-to-User Mapping

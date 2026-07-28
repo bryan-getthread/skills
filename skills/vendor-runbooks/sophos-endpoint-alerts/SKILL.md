@@ -6,6 +6,8 @@ tools: [search_tickets, search_ninjaone_devices, get_ninjaone_device, get_ninjao
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Sophos Endpoint Alerts

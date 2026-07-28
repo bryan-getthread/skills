@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_hudu, web_search, view_openDraft]
 connectors: [IT Glue, Hudu]
 scope: both
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # EOL Product Notice

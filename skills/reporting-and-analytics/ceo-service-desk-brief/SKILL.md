@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [MSP Owner / Leadership]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # CEO Service Desk Brief

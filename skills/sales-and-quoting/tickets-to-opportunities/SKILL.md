@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_members, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Sales & Business Development]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Tickets to Opportunities

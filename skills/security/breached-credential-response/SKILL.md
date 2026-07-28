@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note, update_ticket, view_op
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Breached Credential Response

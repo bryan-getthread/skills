@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, add_ticket_note]
 connectors: [NinjaOne]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Windows 11 Readiness Assessment

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_knowledge_base, 
 connectors: []
 scope: both
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Fewer Escalations & Less Noise]
 ---
 
 # KnowBe4 Awareness & PhishER

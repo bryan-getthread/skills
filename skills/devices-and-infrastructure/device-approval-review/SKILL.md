@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, set_ninjaone_device_approv
 connectors: [NinjaOne]
 scope: global
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Device Approval Review

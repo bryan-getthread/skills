@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note, update_ticket]
 connectors: []
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Fewer Escalations & Less Noise]
 ---
 
 # Defender Quarantine Ops

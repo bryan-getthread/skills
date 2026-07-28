@@ -6,6 +6,8 @@ tools: [search_tickets, create_ticket, update_ticket, add_ticket_note, run_assis
 connectors: []
 scope: single
 flow: no
+role: [Technician, Dispatcher]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Ticket Intake & Formatting

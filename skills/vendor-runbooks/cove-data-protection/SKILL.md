@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_itglue, add_tick
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Always-On Coverage, Risk & Compliance]
 ---
 
 # Cove Data Protection Alerts

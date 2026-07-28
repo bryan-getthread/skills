@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_boards, list_ticket_priorities, upd
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Dispatch & Workload

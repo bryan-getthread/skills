@@ -6,6 +6,8 @@ tools: [update_ticket, list_ticket_statuses, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Status Update Messenger

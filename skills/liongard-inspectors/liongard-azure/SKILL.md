@@ -6,6 +6,8 @@ tools: [liongard_launchpoint, liongard_metric, liongard_detection, liongard_time
 connectors: [Liongard]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Liongard Azure Read

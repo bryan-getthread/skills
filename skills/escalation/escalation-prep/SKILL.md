@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, list_boards, list_ticket
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Escalation Prep

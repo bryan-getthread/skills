@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, search_itglue, add_ticket_
 connectors: [NinjaOne, IT Glue]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Hardware Refresh Forecast

@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, connectwise_rmm_search_devices, liongard_device
 connectors: [NinjaOne, ConnectWise RMM, Liongard, ImmyBot, IT Glue, Hudu]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # RMM Cross-Tool Reconciliation

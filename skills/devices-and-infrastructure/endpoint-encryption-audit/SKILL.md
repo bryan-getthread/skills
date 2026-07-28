@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, liongard_launchpoint, lion
 connectors: [NinjaOne, Liongard, IT Glue, Hudu]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Endpoint Encryption Audit

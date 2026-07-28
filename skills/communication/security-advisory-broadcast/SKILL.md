@@ -6,6 +6,8 @@ tools: [search_clients, search_tickets, search_itglue, search_hudu, web_search, 
 connectors: [IT Glue, Hudu]
 scope: both
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Security Advisory Broadcast

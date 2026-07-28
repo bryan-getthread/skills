@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, run_assistive_ai, add_ticket_note
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher, Technician]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # New Ticket First Touch

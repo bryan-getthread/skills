@@ -6,6 +6,8 @@ tools: [liongard_domain, search_clients, search_tickets, web_search, add_ticket_
 connectors: [Liongard]
 scope: single
 flow: yes
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Always-On Coverage]
 ---
 
 # Typosquat Domain Alert

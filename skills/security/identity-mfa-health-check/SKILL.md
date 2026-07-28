@@ -6,6 +6,8 @@ tools: [liongard_identity, search_tickets, add_ticket_note]
 connectors: [Liongard]
 scope: global
 flow: no
+role: [Security & Compliance Owner, CSM / Account Manager]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Identity MFA Health Check

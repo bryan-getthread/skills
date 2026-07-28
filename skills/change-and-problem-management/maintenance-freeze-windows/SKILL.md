@@ -6,6 +6,8 @@ tools: [search_knowledge_base, search_tickets, search_clients, add_ticket_note, 
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Maintenance Freeze Windows

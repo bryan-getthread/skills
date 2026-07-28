@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, liongard_domain, web_se
 connectors: [Liongard]
 scope: both
 flow: yes
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Always-On Coverage]
 ---
 
 # Domain Expiry Alert Lifecycle

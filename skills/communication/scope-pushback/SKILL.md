@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, view_openDraft, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Technician, CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Scope Pushback

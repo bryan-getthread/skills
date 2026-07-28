@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, search_contacts, search_clients]
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Faster Resolution & Response]
 ---
 
 # Incident Comms Cadence

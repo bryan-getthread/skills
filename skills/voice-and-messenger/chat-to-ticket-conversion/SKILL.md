@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, create_ticket, assign_contact, add_ticket
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Chat-to-Ticket Conversion

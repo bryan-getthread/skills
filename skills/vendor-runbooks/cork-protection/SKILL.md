@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_itglue, add_ticket_note, update_t
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Cork Protection Posture

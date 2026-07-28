@@ -6,6 +6,8 @@ tools: [search_clients, search_tickets, search_members, list_ticket_statuses, up
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Pod-Based Dispatch

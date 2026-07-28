@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, get_ninjaone_device_activi
 connectors: [NinjaOne, IT Glue, Hudu]
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Storage Capacity Planning

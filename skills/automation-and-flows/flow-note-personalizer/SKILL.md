@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Flow Note Personalizer

@@ -6,6 +6,8 @@ tools: [search_tickets, liongard_domain, add_ticket_note, update_ticket, view_op
 connectors: [Liongard]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Faster Resolution & Response, Risk & Compliance]
 ---
 
 # DMARC SPF Failure Triage

@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, merge_ticket, list_ticke
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # RE/FW Reopen Detection

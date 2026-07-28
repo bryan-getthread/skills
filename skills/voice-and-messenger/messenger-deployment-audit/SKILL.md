@@ -6,6 +6,8 @@ tools: [search_clients, search_tickets, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Messenger Deployment Audit
