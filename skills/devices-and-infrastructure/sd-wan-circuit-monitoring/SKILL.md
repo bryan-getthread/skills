@@ -6,6 +6,8 @@ tools: [liongard_launchpoint, liongard_metric, liongard_timeline, search_ninjaon
 connectors: [Liongard, NinjaOne, IT Glue]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Always-On Coverage]
 ---
 
 # SD-WAN / Multi-Circuit Monitoring

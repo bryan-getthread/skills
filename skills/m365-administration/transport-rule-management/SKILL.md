@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_knowledge_base, add_ticket_note, 
 connectors: [IT Glue]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Transport Rule Management

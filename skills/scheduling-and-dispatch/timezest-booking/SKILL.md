@@ -6,6 +6,8 @@ tools: [search_tickets, get_timezest_scheduling_requests, list_timezest_appointm
 connectors: [TimeZest]
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # TimeZest Booking

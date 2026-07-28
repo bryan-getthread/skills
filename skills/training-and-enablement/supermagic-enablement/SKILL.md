@@ -6,6 +6,8 @@ tools: [search_tickets, search_thread_docs, search_members]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Super Magic Enablement

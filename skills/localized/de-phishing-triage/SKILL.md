@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_knowledge_base, add_ticket_note,
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Phishing-Triage

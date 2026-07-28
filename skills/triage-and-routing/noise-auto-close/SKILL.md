@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, list_ticket_statuses]
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Noise Auto-Close

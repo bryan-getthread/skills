@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_knowledge_base, add_ticket_note, 
 connectors: [IT Glue, Hudu]
 scope: global
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Always-On Coverage]
 ---
 
 # M365 Tenant Health Report

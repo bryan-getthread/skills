@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_priorities, list_ticket_statuses, update_tic
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager, Dispatcher]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Halo SLA and Priorities

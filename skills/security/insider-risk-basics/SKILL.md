@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, search_itglue]
 connectors: [IT Glue]
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Insider Risk Basics

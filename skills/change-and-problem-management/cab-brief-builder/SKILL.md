@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note, list_boards, lis
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # CAB Brief Builder

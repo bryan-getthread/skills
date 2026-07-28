@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket]
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Autotask Merge Simulation

@@ -6,6 +6,8 @@ tools: [search_tickets, send_approval, add_ticket_note]
 connectors: [Zapier: QuickBooks Online]
 scope: both
 flow: no
+role: [Service & Ops Manager, MSP Owner / Leadership]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Zapier QuickBooks Time & Billing

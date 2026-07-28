@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, search_contacts, add_ticket_note, update
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Fewer Escalations & Less Noise, Risk & Compliance]
 ---
 
 # New User Created Alert

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, send_approval, update_t
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # New Ticket Approval Gate

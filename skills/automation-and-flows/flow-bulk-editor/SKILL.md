@@ -6,6 +6,8 @@ tools: [list_flows, get_flow, update_flow]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Flow Bulk Editor

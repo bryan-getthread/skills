@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_ninjaone_devices, add_ticket_note]
 connectors: [NinjaOne, IT Glue]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Printer Fleet Review

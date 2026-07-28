@@ -6,6 +6,8 @@ tools: [list_ninjaone_alerts, get_ninjaone_device, get_ninjaone_device_activitie
 connectors: [NinjaOne, IT Glue]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Backup Failure Triage

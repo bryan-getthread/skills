@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_knowledge_base, add_ticket_note, 
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Purview DLP Policy

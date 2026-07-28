@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, add_ticket_note]
 connectors: [Notion]
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion), Time & Cost Savings (Capacity)]
 ---
 
 # Notion QBR Page

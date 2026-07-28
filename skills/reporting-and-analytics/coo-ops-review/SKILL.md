@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, search_clients, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [MSP Owner / Leadership]
+outcome: [Fewer Escalations & Less Noise, Retention & Growth (CSAT/Expansion)]
 ---
 
 # COO Ops Review

@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses, list_ticket_prioritie
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Ticket Triage

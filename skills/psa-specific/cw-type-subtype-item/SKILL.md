@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, update_ticket, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # CW Type / Subtype / Item Classification

@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Tech Morning Ritual

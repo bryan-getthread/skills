@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, send_approval, add_ticket_note]
 connectors: [Zapier: Stripe]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Stripe Payment Link

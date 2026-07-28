@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, get_ninjaone_device, add_ticket_note, upd
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Always-On Coverage, Risk & Compliance]
 ---
 
 # Datto BCDR Verification

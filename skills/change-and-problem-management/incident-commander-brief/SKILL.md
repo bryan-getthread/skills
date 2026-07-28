@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, search_members]
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager, MSP Owner / Leadership]
+outcome: [Faster Resolution & Response]
 ---
 
 # Incident Commander Brief

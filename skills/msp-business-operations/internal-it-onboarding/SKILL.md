@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, search_knowledge_base, search_itglue, se
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Internal IT Onboarding

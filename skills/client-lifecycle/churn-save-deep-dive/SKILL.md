@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts]
 connectors: []
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Churn Save Deep Dive

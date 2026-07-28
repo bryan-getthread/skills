@@ -6,6 +6,8 @@ tools: [search_contacts, search_clients, search_tickets, create_ticket, update_t
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Always-On Coverage]
 ---
 
 # Voicemail to Ticket

@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Security & Compliance Owner, Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Faster Resolution & Response]
 ---
 
 # SOC Shift Handoff

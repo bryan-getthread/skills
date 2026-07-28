@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, search_clients, list_boards, list_ticket
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Smart Dispatch

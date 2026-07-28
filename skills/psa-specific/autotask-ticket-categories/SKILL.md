@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Autotask Ticket Categories

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, add_ticket_note]
 connectors: [Zapier: QuickBooks]
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # QuickBooks Invoice Draft

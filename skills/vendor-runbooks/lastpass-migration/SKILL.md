@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_itglue, search_hudu, search_know
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance]
 ---
 
 # LastPass Migration

@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, search_itglue, search_k
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Offboarding Completeness Audit

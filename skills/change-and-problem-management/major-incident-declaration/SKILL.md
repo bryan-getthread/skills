@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, create_ticket, list_tick
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager, MSP Owner / Leadership]
+outcome: [Faster Resolution & Response]
 ---
 
 # Major Incident Declaration

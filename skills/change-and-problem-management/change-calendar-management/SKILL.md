@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_clients, schedule_ticket, 
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Change Calendar Management

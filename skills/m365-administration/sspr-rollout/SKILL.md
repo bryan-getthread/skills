@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note, update_ticket, s
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # SSPR Rollout

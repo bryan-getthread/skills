@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_statuses, add_ticket_note, update_ticket, sc
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Waiting-on-Client Audit

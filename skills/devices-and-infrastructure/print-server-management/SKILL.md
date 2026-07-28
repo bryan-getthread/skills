@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, list_ninjaone_windows_serv
 connectors: [NinjaOne, IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Print Server Management

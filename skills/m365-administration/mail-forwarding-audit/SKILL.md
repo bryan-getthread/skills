@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, add_ticket_note, update
 connectors: [IT Glue]
 scope: both
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Mail Forwarding Audit

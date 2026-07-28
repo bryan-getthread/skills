@@ -6,6 +6,8 @@ tools: [search_tickets, log_time_entry]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Tech End-of-Day Ritual

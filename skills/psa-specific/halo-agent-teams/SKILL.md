@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, update_ticket, add_ticket_note, search_memb
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Halo Agent Teams

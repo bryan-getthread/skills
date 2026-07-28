@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, search_knowledge_base, 
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Distribution List Management

@@ -6,6 +6,8 @@ tools: [search_tickets, list_flows, list_intents, get_flow, get_intent, list_boa
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Automation ROI Report

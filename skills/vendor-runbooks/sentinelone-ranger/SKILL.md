@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_ninjaone_devices, get_ninjaone_de
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Fewer Escalations & Less Noise]
 ---
 
 # SentinelOne Ranger

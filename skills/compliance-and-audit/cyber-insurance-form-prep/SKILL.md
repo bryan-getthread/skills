@@ -6,6 +6,8 @@ tools: [search_tickets, liongard_identity, liongard_cyber_risk_dashboard, search
 connectors: [Liongard, NinjaOne, IT Glue]
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Cyber Insurance Form Prep

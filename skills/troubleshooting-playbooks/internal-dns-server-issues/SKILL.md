@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, add_t
 connectors: [IT Glue, Hudu, Liongard]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Internal DNS Server Issues

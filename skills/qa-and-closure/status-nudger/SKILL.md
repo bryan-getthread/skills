@@ -6,6 +6,8 @@ tools: [search_tickets, send_approval, add_ticket_note, list_ticket_statuses]
 connectors: []
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Status Nudger

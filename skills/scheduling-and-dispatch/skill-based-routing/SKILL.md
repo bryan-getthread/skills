@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, update_ticket, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Skill-Based Routing

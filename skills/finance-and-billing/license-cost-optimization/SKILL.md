@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, web_search, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # License Cost Optimization

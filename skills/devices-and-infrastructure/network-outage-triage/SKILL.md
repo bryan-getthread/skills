@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, list_ninjaone_alerts, get_ninjaone_device, sear
 connectors: [NinjaOne, IT Glue]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Network Outage Triage

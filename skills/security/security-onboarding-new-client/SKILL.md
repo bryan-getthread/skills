@@ -6,6 +6,8 @@ tools: [search_clients, search_contacts, search_tickets, search_ninjaone_devices
 connectors: [NinjaOne, ConnectWise RMM, IT Glue, Liongard]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Security Onboarding New Client

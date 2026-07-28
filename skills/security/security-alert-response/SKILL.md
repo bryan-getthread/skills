@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, add_ticket_note, update
 connectors: [IT Glue]
 scope: single
 flow: no
+role: [Dispatcher, Security & Compliance Owner]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Security Alert Response

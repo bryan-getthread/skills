@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft]
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Expectation-Setting Acknowledgment

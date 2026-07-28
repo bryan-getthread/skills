@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_members]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Sentiment Closure Report

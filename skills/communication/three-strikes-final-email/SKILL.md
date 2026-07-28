@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Technician, CSM / Account Manager]
+outcome: [Time & Cost Savings (Capacity), Retention & Growth (CSAT/Expansion)]
 ---
 
 # Three Strikes Final Email

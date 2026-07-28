@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_statuses, list_boards, search_knowledge_base
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # PSA Closed Status Taxonomy

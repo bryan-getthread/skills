@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, add_ticket_note]
 connectors: [Zapier: Slack]
 scope: single
 flow: no
+role: [Technician, Dispatcher]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Zapier Slack Escalation Ping

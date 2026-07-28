@@ -6,6 +6,8 @@ tools: [search_clients, search_contacts, search_tickets, search_ninjaone_devices
 connectors: [NinjaOne, ConnectWise RMM, IT Glue]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Service & Ops Manager]
+outcome: [Always-On Coverage, Risk & Compliance]
 ---
 
 # MDR Client Onboarding

@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Project Conversion Inbox Cleanup

@@ -6,6 +6,8 @@ tools: [search_tickets, search_ninjaone_devices, get_ninjaone_device, list_ninja
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # High CPU/Memory Alert

@@ -6,6 +6,8 @@ tools: [search_tickets, schedule_ticket, update_schedule_entry, add_ticket_note,
 connectors: []
 scope: both
 flow: no
+role: [Dispatcher]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Autotask Service Call Scheduling

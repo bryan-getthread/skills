@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_hudu, notion-search, notion-fetch,
 connectors: [IT Glue, Hudu, Notion]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Environment Facts Updater

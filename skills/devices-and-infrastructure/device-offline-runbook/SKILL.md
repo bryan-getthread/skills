@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, get_ninjaone_device_activi
 connectors: [NinjaOne, IT Glue]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Device Offline Runbook

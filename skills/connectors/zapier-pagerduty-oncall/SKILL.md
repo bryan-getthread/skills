@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note]
 connectors: [Zapier: PagerDuty]
 scope: single
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # Zapier PagerDuty On-Call

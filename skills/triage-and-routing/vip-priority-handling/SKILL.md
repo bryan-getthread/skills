@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, update_ticket, add_tick
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Retention & Growth (CSAT/Expansion), Faster Resolution & Response]
 ---
 
 # VIP Priority Handling

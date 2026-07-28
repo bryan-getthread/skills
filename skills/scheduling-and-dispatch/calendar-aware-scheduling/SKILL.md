@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, schedule_ticket, update_schedule_entry]
 connectors: [Microsoft 365, Zapier: Google Calendar]
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Calendar-Aware Scheduling

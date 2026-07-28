@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note]
 connectors: [Zapier: Microsoft Outlook]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Faster Resolution & Response]
 ---
 
 # Zapier Outlook Client Email

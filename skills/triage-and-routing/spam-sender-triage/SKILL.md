@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, update_ticket, add_ticket_note, list_ti
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Spam Sender Triage

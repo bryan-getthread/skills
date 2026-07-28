@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_hudu, add_ticket_note]
 connectors: [IT Glue, Hudu]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # PCI DSS Scope Review

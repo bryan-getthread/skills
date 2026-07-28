@@ -6,6 +6,8 @@ tools: [liongard_cyber_risk_dashboard, liongard_identity, liongard_detection, se
 connectors: [Liongard]
 scope: global
 flow: no
+role: [Security & Compliance Owner, CSM / Account Manager]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Cyber Risk Posture Review

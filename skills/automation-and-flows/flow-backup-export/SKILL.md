@@ -6,6 +6,8 @@ tools: [list_flows, get_flow]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Flow Backup Export

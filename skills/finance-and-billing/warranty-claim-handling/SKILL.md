@@ -6,6 +6,8 @@ tools: [search_tickets, get_ninjaone_device, search_ninjaone_devices, web_search
 connectors: [NinjaOne]
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Warranty Claim Handling

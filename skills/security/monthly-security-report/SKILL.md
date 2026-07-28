@@ -6,6 +6,8 @@ tools: [search_tickets, liongard_cyber_risk_dashboard, add_ticket_note]
 connectors: [Liongard]
 scope: global
 flow: no
+role: [Security & Compliance Owner, CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion), Risk & Compliance]
 ---
 
 # Monthly Security Report

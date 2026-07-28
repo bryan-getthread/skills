@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, list_ticket_statuses]
 connectors: []
 scope: both
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Escalation Completeness Gate

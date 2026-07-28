@@ -6,6 +6,8 @@ tools: [search_tickets, update_schedule_entry, schedule_ticket, add_ticket_note,
 connectors: [TimeZest]
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Reschedule Request Handling

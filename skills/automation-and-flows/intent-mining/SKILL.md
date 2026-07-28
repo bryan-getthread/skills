@@ -6,6 +6,8 @@ tools: [search_tickets, list_intents, list_boards, get_intent]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Intent Mining

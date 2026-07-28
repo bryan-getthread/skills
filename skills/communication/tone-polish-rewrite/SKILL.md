@@ -6,6 +6,8 @@ tools: []
 connectors: []
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Tone Polish Rewrite

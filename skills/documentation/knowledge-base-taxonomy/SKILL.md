@@ -6,6 +6,8 @@ tools: [search_knowledge_base, search_tickets, search_itglue, search_hudu, notio
 connectors: [IT Glue, Hudu, Notion]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Knowledge Base Taxonomy

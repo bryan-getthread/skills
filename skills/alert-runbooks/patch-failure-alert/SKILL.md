@@ -6,6 +6,8 @@ tools: [search_tickets, search_ninjaone_devices, get_ninjaone_device, get_ninjao
 connectors: [NinjaOne]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # Patch Failure Alert

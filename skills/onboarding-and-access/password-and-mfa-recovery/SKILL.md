@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_knowledge_base, search_itglue, a
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Password & MFA Recovery

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion), Fewer Escalations & Less Noise]
 ---
 
 # Invoice Dispute Investigation

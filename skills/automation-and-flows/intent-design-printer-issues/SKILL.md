@@ -6,6 +6,8 @@ tools: [list_intents, get_intent, create_intent, update_intent, set_variation_ar
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Printer Issues Intent Design

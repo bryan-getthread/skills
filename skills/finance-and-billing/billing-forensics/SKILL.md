@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, add_ticket_note]
 connectors: [Zapier: QuickBooks, Zapier: Xero]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Billing Forensics

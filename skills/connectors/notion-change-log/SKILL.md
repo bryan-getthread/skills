@@ -6,6 +6,8 @@ tools: [search_tickets, send_approval]
 connectors: [Notion]
 scope: both
 flow: no
+role: [Service & Ops Manager, Security & Compliance Owner]
+outcome: [Risk & Compliance, Time & Cost Savings (Capacity)]
 ---
 
 # Notion Change Log

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_itglue, add_tick
 connectors: []
 scope: both
 flow: no
+role: [Technician]
+outcome: [Always-On Coverage, Risk & Compliance]
 ---
 
 # M365 SaaS Backup

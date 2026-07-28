@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, update_ticket, add_ticket_note, log_time
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Autotask Contracts Blocks

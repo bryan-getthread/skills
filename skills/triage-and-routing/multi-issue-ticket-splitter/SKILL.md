@@ -6,6 +6,8 @@ tools: [search_tickets, create_ticket, update_ticket, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Multi-Issue Ticket Splitter

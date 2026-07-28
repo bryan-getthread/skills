@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Security & Compliance Owner, Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Security Noise Tuning

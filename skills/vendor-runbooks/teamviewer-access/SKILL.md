@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_itglue, add_ticket_note, update_t
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # TeamViewer Access

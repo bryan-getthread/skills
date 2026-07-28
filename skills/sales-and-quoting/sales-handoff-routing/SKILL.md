@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, list_boards, search_memb
 connectors: [Zapier: Microsoft Outlook]
 scope: single
 flow: no
+role: [Sales & Business Development]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Sales Handoff Routing

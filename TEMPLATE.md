@@ -12,6 +12,8 @@ tools: [search_tickets, add_ticket_note]   # metadata for validation — do NOT 
 connectors: []            # e.g. [NinjaOne]; [Zapier: Microsoft Teams]; [] if native-only
 scope: both               # single | global | both — one ticket, across all tickets, or either
 flow: yes                 # yes | no — can a Flow trigger this automatically on matching tickets?
+role: [Technician]        # 1-2 values from research/taxonomy.md — who reaches for this skill
+outcome: [Faster Resolution & Response]   # 1-2 values from research/taxonomy.md — what it's worth
 ---
 
 # Short Title Case Name

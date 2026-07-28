@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note, update_ticket, w
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Intune Enrollment Troubleshooting

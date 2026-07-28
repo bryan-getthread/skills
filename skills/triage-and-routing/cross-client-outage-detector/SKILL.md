@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, create_ticket, add_ticket_note]
 connectors: []
 scope: global
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Cross-Client Outage Detector

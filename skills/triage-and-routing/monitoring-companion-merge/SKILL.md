@@ -6,6 +6,8 @@ tools: [search_tickets, merge_ticket, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # Monitoring Companion Merge

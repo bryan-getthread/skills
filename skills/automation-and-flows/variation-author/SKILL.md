@@ -6,6 +6,8 @@ tools: [create_intent, update_intent, get_intent, list_intents, update_variation
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Variation Author

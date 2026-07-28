@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, view_
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Retention & Growth (CSAT/Expansion)]
 ---
 
 # Screen Share Help Guide

@@ -6,6 +6,8 @@ tools: [search_tickets, get_ninjaone_device, get_ninjaone_device_activities, lis
 connectors: [NinjaOne, Liongard, IT Glue]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # RAID Degradation Alert

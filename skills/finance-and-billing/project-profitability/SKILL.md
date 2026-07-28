@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_members]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager, MSP Owner / Leadership]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Project Profitability

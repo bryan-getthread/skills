@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, add_ticket_note, update_ticket]
 connectors: []
 scope: global
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Out-of-Scope Billing Flag

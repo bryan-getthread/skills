@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Follow-up Chaser

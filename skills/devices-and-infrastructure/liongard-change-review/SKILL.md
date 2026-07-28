@@ -6,6 +6,8 @@ tools: [liongard_environment, liongard_detection, liongard_timeline, liongard_ev
 connectors: [Liongard]
 scope: global
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Liongard Change Review

@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_priorities, search_clients]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Faster Resolution & Response]
 ---
 
 # Queue Scoring Triage

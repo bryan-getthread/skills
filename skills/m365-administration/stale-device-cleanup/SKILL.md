@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note, update_ticket, s
 connectors: [IT Glue, Hudu]
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Risk & Compliance]
 ---
 
 # Stale Device Cleanup

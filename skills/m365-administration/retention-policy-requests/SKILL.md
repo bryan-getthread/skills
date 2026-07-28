@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, search_knowledge_base, 
 connectors: [IT Glue]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Retention Policy Requests

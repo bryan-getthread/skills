@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note, update_ticket]
 connectors: [Zapier: DocuSign]
 scope: single
 flow: no
+role: [Service & Ops Manager, Security & Compliance Owner]
+outcome: [Risk & Compliance, Time & Cost Savings (Capacity)]
 ---
 
 # Zapier DocuSign Authorization

@@ -6,6 +6,8 @@ tools: [search_itglue, search_knowledge_base, search_tickets, add_ticket_note]
 connectors: [IT Glue]
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Compliance Questionnaire Assist

@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, search_members, schedule
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response, Fewer Escalations & Less Noise]
 ---
 
 # Single Ticket Handoff Card

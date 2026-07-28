@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, list_ticket_priorities, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Priority Downgrade Guard

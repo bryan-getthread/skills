@@ -6,6 +6,8 @@ tools: [liongard_launchpoint, liongard_domain, liongard_metric, liongard_detecti
 connectors: [Liongard]
 scope: both
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Liongard Internet Domain & TLS Read

@@ -6,6 +6,8 @@ tools: [search_tickets, run_assistive_ai, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Technician, Service & Ops Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Sentiment Score Explainer

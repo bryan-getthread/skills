@@ -6,6 +6,8 @@ tools: []
 connectors: []
 scope: both
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Defensive Writing Standard

@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, schedule_ticket, create_
 connectors: [TimeZest]
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Appointment No-Show Follow-Up

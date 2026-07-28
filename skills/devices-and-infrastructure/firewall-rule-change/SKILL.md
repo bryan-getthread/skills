@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_hudu, search_knowledge_base, updat
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance]
 ---
 
 # Firewall Rule Change Request

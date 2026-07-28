@@ -6,6 +6,8 @@ tools: [list_ninjaone_organizations, search_ninjaone_devices, get_ninjaone_devic
 connectors: [NinjaOne]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Fleet Health Sweep

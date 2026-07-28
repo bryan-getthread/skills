@@ -6,6 +6,8 @@ tools: [liongard_launchpoint, liongard_timeline, liongard_detection, liongard_me
 connectors: [Liongard, IT Glue]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Firewall Config Backup Audit

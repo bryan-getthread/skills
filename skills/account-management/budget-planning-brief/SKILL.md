@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_ninjaone_devices]
 connectors: [NinjaOne]
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Budget Planning Brief

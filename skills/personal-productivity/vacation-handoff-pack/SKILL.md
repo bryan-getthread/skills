@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, update_ticket, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Vacation Handoff Pack

@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket]
 connectors: [Linear]
 scope: global
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Linear Release Notes

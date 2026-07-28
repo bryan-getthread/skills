@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note, log_time_entry, web_se
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Mail Trace Investigation

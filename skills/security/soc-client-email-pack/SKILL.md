@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, view_openDraft, send_client_email]
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Faster Resolution & Response, Retention & Growth (CSAT/Expansion)]
 ---
 
 # SOC Client Email Pack

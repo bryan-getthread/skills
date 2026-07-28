@@ -6,6 +6,8 @@ tools: [search_tickets, view_openDraft]
 connectors: []
 scope: single
 flow: no
+role: [Technician, CSM / Account Manager]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Difficult News Delivery

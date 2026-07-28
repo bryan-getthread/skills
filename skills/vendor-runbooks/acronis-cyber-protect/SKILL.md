@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, get_ninjaone_device, get_ninjaone_device_
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance, Always-On Coverage]
 ---
 
 # Acronis Cyber Protect

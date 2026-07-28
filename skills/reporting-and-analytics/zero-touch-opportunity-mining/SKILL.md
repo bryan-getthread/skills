@@ -6,6 +6,8 @@ tools: [search_tickets, list_intents, list_flows, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Zero-Touch Opportunity Mining

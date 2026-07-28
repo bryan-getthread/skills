@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_knowledge_base, add_ticket_note]
 connectors: [IT Glue]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # SOC2 Evidence Collection

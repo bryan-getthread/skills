@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, schedule_ticket]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Stale Ticket Follow-Up Cadence

@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, add_ticket_note, update
 connectors: [IT Glue, NinjaOne]
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Ransomware Response

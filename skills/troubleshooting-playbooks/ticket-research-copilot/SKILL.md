@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, searc
 connectors: [IT Glue, Hudu, NinjaOne]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Ticket Research Copilot

@@ -6,6 +6,8 @@ tools: [liongard_environment, liongard_launchpoint, liongard_metric, liongard_qu
 connectors: [Liongard]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Liongard Sophos Firewall Read

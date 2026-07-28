@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_priorities, list_ticket_statuse
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Faster Resolution & Response]
 ---
 
 # SLA Analytics

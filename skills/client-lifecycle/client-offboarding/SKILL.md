@@ -6,6 +6,8 @@ tools: [search_clients, search_contacts, search_tickets, create_ticket, update_t
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Client Offboarding

@@ -6,6 +6,8 @@ tools: [search_knowledge_base, search_itglue, search_hudu, search_tickets, searc
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Dispatcher Intake

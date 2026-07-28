@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_knowledge_base, add_ticket_note, 
 connectors: [IT Glue, Hudu, Liongard]
 scope: global
 flow: no
+role: [Service & Ops Manager, Security & Compliance Owner]
+outcome: [Risk & Compliance, Fewer Escalations & Less Noise]
 ---
 
 # Tenant Onboarding Checklist

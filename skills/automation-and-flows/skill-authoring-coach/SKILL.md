@@ -6,6 +6,8 @@ tools: [list_skills, load_skill, create_skill, update_skill, search_tickets]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Skill Authoring Coach

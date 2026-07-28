@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Security Incident Postmortem

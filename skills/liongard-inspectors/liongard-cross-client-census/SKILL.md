@@ -6,6 +6,8 @@ tools: [liongard_environment, liongard_launchpoint, liongard_metric, liongard_qu
 connectors: [Liongard]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Liongard Cross-Client Census

@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, search_itglue, search_hudu, add_t
 connectors: [IT Glue, Hudu]
 scope: both
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Supporting Schools and Education

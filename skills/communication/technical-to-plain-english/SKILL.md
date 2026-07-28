@@ -6,6 +6,8 @@ tools: [search_tickets]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Retention & Growth (CSAT/Expansion), Time & Cost Savings (Capacity)]
 ---
 
 # Technical to Plain English

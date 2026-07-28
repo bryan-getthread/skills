@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_priorities, search_members]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Morning Dispatch Report

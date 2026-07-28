@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, add_ticket_note, list_ticket_statuses]
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Dead-Air Call Filter

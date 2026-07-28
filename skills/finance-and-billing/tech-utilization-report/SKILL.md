@@ -6,6 +6,8 @@ tools: [search_tickets, search_members]
 connectors: []
 scope: global
 flow: no
+role: [MSP Owner / Leadership, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Tech Utilization Report

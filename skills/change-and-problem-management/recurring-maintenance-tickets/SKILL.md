@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, get_ninjaone_device_acti
 connectors: [NinjaOne]
 scope: both
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Recurring Maintenance Tickets

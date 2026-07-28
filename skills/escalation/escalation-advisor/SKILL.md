@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_priorities, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Escalation Advisor

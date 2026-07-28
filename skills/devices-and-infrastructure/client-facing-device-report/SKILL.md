@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, list_ninjaone_alerts, add_
 connectors: [NinjaOne]
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Client-Facing Device Report

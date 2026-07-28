@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, add_ticket_note, web_se
 connectors: []
 scope: global
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Procurement Quote Request

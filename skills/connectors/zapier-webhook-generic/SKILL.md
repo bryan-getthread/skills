@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: [Zapier: Webhooks by Zapier]
 scope: single
 flow: no
+role: [Service & Ops Manager, Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Zapier Webhook Generic

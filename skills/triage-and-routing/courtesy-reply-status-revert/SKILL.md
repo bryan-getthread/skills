@@ -6,6 +6,8 @@ tools: [search_tickets, update_ticket, list_ticket_statuses]
 connectors: []
 scope: single
 flow: yes
+role: [Dispatcher]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # Courtesy Reply Status Revert

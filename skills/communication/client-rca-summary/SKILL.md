@@ -6,6 +6,8 @@ tools: [search_tickets, search_knowledge_base, view_openDraft]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Retention & Growth (CSAT/Expansion)]
 ---
 
 # Client RCA Summary

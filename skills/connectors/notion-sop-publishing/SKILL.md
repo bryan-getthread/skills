@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: [Notion]
 scope: single
 flow: no
+role: [Technician, Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Fewer Escalations & Less Noise]
 ---
 
 # Notion SOP Publishing

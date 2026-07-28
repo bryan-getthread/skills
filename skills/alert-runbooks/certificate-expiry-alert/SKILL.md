@@ -6,6 +6,8 @@ tools: [search_tickets, liongard_metric, liongard_timeline, liongard_launchpoint
 connectors: [Liongard, IT Glue, Hudu]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # Certificate Expiry Alert

@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: [Zapier: SharePoint]
 scope: single
 flow: no
+role: [Technician, Security & Compliance Owner]
+outcome: [Risk & Compliance, Time & Cost Savings (Capacity)]
 ---
 
 # Zapier SharePoint Ticket Filing

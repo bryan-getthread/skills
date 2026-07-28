@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_ninjaone_devices, list_ninjaone_a
 connectors: [NinjaOne, Liongard]
 scope: global
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # IT Roadmap Builder

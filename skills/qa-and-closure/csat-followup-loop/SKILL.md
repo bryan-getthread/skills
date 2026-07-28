@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, search_members]
 connectors: [Zapier: Typeform, Zapier: Microsoft Teams, Zapier: Outlook]
 scope: global
 flow: no
+role: [Service & Ops Manager, CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # CSAT Follow-Up Loop

@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_ticket_priorities, list_ticket_stat
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Workload-Balancing Assignment

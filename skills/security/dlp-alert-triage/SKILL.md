@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, search_clients, add_ticket_note, update
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Fewer Escalations & Less Noise, Risk & Compliance]
 ---
 
 # DLP Alert Triage

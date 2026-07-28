@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note, update_ticket, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise]
 ---
 
 # EOD Closed Ticket Audit

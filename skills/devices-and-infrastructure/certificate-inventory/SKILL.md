@@ -6,6 +6,8 @@ tools: [search_itglue, search_hudu, liongard_launchpoint, liongard_metric, liong
 connectors: [Liongard, IT Glue, Hudu]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Certificate Inventory

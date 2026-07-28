@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_boards, update_ticket]
 connectors: []
 scope: global
 flow: no
+role: [Dispatcher]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Dispatcher Morning Ritual

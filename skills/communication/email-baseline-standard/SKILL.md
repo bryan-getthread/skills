@@ -6,6 +6,8 @@ tools: []
 connectors: []
 scope: both
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity), Retention & Growth (CSAT/Expansion)]
 ---
 
 # Email Baseline Standard

@@ -6,6 +6,8 @@ tools: [search_tickets, search_itglue, search_hudu, search_knowledge_base, add_t
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Security Questionnaire Vendor DDQ

@@ -6,6 +6,8 @@ tools: [search_itglue, search_hudu, notion-search, notion-fetch, search_knowledg
 connectors: [IT Glue, Hudu, Notion]
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity), Risk & Compliance]
 ---
 
 # Stale Doc Hygiene

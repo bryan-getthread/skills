@@ -6,6 +6,8 @@ tools: [search_contacts, send_approval, update_ticket, add_ticket_note, list_tic
 connectors: []
 scope: single
 flow: yes
+role: [Service & Ops Manager]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Approver Self-Skip

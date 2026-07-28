@@ -6,6 +6,8 @@ tools: [search_tickets, add_ticket_note]
 connectors: []
 scope: single
 flow: no
+role: [Technician]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Ticket Summary & Closure Note

@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, update_ticket]
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Intake Classification Tree

@@ -6,6 +6,8 @@ tools: [liongard_launchpoint, liongard_identity, liongard_domain, liongard_metri
 connectors: [Liongard]
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion), Risk & Compliance]
 ---
 
 # Liongard QBR Evidence Pack

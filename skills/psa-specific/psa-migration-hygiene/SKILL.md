@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards, list_ticket_statuses, update_ticket, add_ti
 connectors: []
 scope: both
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Time & Cost Savings (Capacity)]
 ---
 
 # PSA Migration Hygiene

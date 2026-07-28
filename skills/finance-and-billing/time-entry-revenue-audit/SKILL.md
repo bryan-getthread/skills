@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, log_time_entry, add_ticket_note]
 connectors: []
 scope: global
 flow: no
+role: [Service & Ops Manager]
+outcome: [Risk & Compliance]
 ---
 
 # Time Entry Revenue Audit

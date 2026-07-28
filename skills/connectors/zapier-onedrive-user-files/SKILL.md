@@ -6,6 +6,8 @@ tools: [search_tickets, search_contacts, add_ticket_note]
 connectors: [Zapier: OneDrive]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Zapier OneDrive User Files

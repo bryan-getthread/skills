@@ -13,6 +13,10 @@ execute. Every skill is a copy-paste prompt an MSP service desk runs in Super Ma
    [`research/tool-catalog.md`](research/tool-catalog.md). If it needs an integration, list
    it under `connectors:` and make the prompt degrade gracefully when it's absent. If a tool
    isn't in the catalog, it doesn't exist — don't use it.
+2a. **Tag role and outcome.** Set `role:` and `outcome:` from the fixed enums in
+   [`research/taxonomy.md`](research/taxonomy.md) — these power the docs site's browse
+   filters, so don't invent new values. Tag from the skill's actual mechanism, not just its
+   category; tag two values when genuinely both apply.
 3. **Write the prompt.** One workflow, guardrails baked in (see below). Test it by pasting
    it into Super Magic against a real tenant.
 4. **Open a PR.** Run `python3 tools/gen_catalog.py` first to refresh the catalog. A
@@ -30,6 +34,8 @@ tools: [search_tickets, add_ticket_note]   # metadata only — never named in th
 connectors: []          # e.g. [NinjaOne]; [Zapier: Microsoft Teams]; [] if native-only
 scope: both             # single | global | both
 flow: yes               # yes | no
+role: [Technician]      # 1-2 values from research/taxonomy.md
+outcome: [Faster Resolution & Response]   # 1-2 values from research/taxonomy.md
 ---
 
 # Short Title Case Name

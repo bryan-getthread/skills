@@ -6,6 +6,8 @@ tools: [search_tickets, list_boards]
 connectors: []
 scope: global
 flow: no
+role: [MSP Owner / Leadership]
+outcome: [Time & Cost Savings (Capacity)]
 ---
 
 # Exec Weekly Ritual

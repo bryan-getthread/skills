@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, merge_ticket, add_ticke
 connectors: []
 scope: single
 flow: no
+role: [Security & Compliance Owner, Technician]
+outcome: [Risk & Compliance, Faster Resolution & Response]
 ---
 
 # Blackpoint SOC Response

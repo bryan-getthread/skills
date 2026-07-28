@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, search_contacts, search_knowledge_base, 
 connectors: []
 scope: global
 flow: no
+role: [Security & Compliance Owner, CSM / Account Manager]
+outcome: [Risk & Compliance, Retention & Growth (CSAT/Expansion)]
 ---
 
 # Phishing Simulation Program

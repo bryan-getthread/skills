@@ -6,6 +6,8 @@ tools: [liongard_identity, liongard_detection, liongard_timeline, search_tickets
 connectors: [Liongard]
 scope: global
 flow: no
+role: [Security & Compliance Owner]
+outcome: [Risk & Compliance]
 ---
 
 # Global Admin Audit

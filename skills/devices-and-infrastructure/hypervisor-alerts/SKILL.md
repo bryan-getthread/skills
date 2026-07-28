@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, list_ninjaone_alerts, get_
 connectors: [NinjaOne, IT Glue, Hudu]
 scope: single
 flow: yes
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Hypervisor Alert Triage

@@ -6,6 +6,8 @@ tools: [search_clients, search_contacts, create_ticket, update_ticket, list_boar
 connectors: [IT Glue, Hudu]
 scope: single
 flow: no
+role: [CSM / Account Manager]
+outcome: [Retention & Growth (CSAT/Expansion)]
 ---
 
 # Client Onboarding Runbook

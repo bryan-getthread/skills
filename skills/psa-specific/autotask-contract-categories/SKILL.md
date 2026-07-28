@@ -6,6 +6,8 @@ tools: [search_tickets, search_clients, update_ticket, add_ticket_note]
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher, Service & Ops Manager]
+outcome: [Faster Resolution & Response, Time & Cost Savings (Capacity)]
 ---
 
 # Autotask Contract Categories

@@ -6,6 +6,8 @@ tools: [search_tickets, list_ticket_statuses, update_ticket, add_ticket_note, se
 connectors: []
 scope: single
 flow: no
+role: [Service & Ops Manager]
+outcome: [Fewer Escalations & Less Noise, Faster Resolution & Response]
 ---
 
 # Halo Actions & Workflows

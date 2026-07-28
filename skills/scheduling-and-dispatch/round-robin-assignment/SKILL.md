@@ -6,6 +6,8 @@ tools: [search_tickets, search_members, list_ticket_statuses, update_ticket, add
 connectors: []
 scope: both
 flow: yes
+role: [Dispatcher]
+outcome: [Faster Resolution & Response]
 ---
 
 # Round-Robin Assignment

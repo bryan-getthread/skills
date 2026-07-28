@@ -6,6 +6,8 @@ tools: [search_ninjaone_devices, get_ninjaone_device, reboot_ninjaone_device, ad
 connectors: [NinjaOne]
 scope: single
 flow: no
+role: [Technician]
+outcome: [Faster Resolution & Response]
 ---
 
 # Reboot Request Workflow

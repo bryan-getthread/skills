@@ -6,6 +6,8 @@ tools: [search_tickets, web_search, add_ticket_note]
 connectors: []
 scope: single
 flow: yes
+role: [Security & Compliance Owner, Technician]
+outcome: [Faster Resolution & Response, Always-On Coverage]
 ---
 
 # Email Header Analysis
