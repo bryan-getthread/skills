@@ -2,7 +2,7 @@
 name: Seat Count True-Up
 description: Monthly true-up time — compare each per-seat/per-device agreement's actual counts (RMM devices, onboard/offboard tickets) against what billing says, and produce the evidence pack for adjustments.
 category: Finance & Billing
-tools: [search_tickets, search_clients, search_ninjaone_devices, connectwise_rmm_search_devices]
+tools: [search_tickets, search_clients, search_ninjaone_devices]
 connectors: [NinjaOne, ConnectWise RMM]
 scope: global
 flow: no
@@ -31,7 +31,7 @@ use License Billing Reconciliation instead.)
    no true-up; offer the actual-count half of the pack alone, clearly labeled.
 
 2. Per client, establish the actual count from the strongest available sources: pull the
-   device inventory from the RMM this tenant has (NinjaOne or ConnectWise RMM), filtered to
+   device inventory from NinjaOne if connected (otherwise, e.g. a ConnectWise RMM tenant, ask for a device export), filtered to
    billable device classes per the agreement (exclude spares/decommissioned; state the filter
    used).
 
