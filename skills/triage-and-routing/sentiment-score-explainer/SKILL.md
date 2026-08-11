@@ -2,7 +2,7 @@
 name: Sentiment Score Explainer
 description: Explain why a ticket thread received its sentiment score by citing the exact messages that drove it — no hand-waving, no re-scoring.
 category: Triage & Routing
-tools: [search_tickets, run_assistive_ai, add_ticket_note]
+tools: [search_tickets, add_ticket_note]
 connectors: []
 scope: both
 flow: yes

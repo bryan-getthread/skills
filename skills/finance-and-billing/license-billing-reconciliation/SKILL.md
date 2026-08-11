@@ -2,7 +2,7 @@
 name: License Billing Reconciliation
 description: When you need to reconcile what a client is billed for against what actually exists — RMM device export × license export × onboarding/offboarding tickets — to find missed adds, missed removals, and billing discrepancies.
 category: Finance & Billing
-tools: [search_tickets, search_clients, add_ticket_note, search_ninjaone_devices, connectwise_rmm_search_devices]
+tools: [search_tickets, search_clients, add_ticket_note, search_ninjaone_devices]
 connectors: [NinjaOne, ConnectWise RMM]
 scope: global
 flow: no
@@ -25,8 +25,8 @@ ones that should be billed but aren't.
 
 1. Gather the inputs. Billing quantities (what the client is currently invoiced for, per line
    item) and the license export come from the requester — paste or upload. Device inventory:
-   pull the client's device list from the RMM (NinjaOne or ConnectWise RMM) if one is
-   connected; otherwise ask for a device export. If any of the three sources is missing, run a
+   pull the client's device list from NinjaOne if it is
+   connected; otherwise (e.g. a ConnectWise RMM tenant) ask for a device export. If any of the three sources is missing, run a
    two-source reconciliation and state the blind spot.
 
 2. Look up the client, then read the onboarding and offboarding tickets for the review period

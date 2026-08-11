@@ -19,6 +19,7 @@ mutates the ticket).
 ## In-app SuperAgent only (usable when the skill runs inside Magic, not the external MCP)
 
 `view_openDraft` and the views family (`view_save`, `view_list`, `view_duplicate`,
+`view_getCurrent`, `view_listFilterAttributes`, `view_searchFilterValues`,
 `view_getCurrent`, …); the skills family (`load_skill`, `create_skill`, `update_skill`,
 `list_skills`, `run_skill_on_ticket`); `create_recap`; `get_next_thread`; `send_client_email`.
 The **runbook family** (`list_ticket_runbooks`, `recommend_runbooks`, `search_runbooks`,

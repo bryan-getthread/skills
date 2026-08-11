@@ -51,8 +51,10 @@ write down the workaround techs are currently using.
 
 7. Output: problem ticket reference, incidents linked, workaround status, next step.
 
-Running as a Flow (trigger: a scheduled sweep or an incident-close event incrementing a
-known signature): create only when the threshold is met by strict signature match — same
+Running as a Flow (trigger: the incident-close event incrementing a known signature —
+Flows are event-driven only, so there is no scheduled/periodic Flow variant; run the
+recurring sweep manually or from an external scheduler instead): create only when the
+threshold is met by strict signature match — same
 client-or-component AND same symptom class; fuzzy matches don't count. If an existing
 problem ticket is found, add the linking note to the new incident(s) only — never create a
 second. Writes limited to one new problem ticket and plain-text linking notes: no
